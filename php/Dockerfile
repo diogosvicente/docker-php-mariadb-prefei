@@ -14,6 +14,7 @@ RUN apt-get update \
        zip \
        unzip \
        curl \
+       poppler-utils \
   && docker-php-ext-configure gd --with-freetype --with-jpeg \
   && docker-php-ext-install \
        intl \
